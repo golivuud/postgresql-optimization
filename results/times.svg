@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" fill="#f6f9fc"/>
+<g font-family="sans-serif" fill="#173451" font-size="16">
+<text x="24" y="32" font-weight="bold">Время выполнения, мс · медиана семи запусков</text>
+<text x="24" y="74">history · до</text><rect x="166" y="58" width="337.62" height="20" fill="#485e86"/><text x="515.62" y="74">25.727</text>
+<text x="24" y="104">history · после</text><rect x="166" y="88" width="0.20" height="20" fill="#00806a"/><text x="178.20" y="104">0.015</text>
+<text x="24" y="166">queue · до</text><rect x="166" y="150" width="387.66" height="20" fill="#485e86"/><text x="565.66" y="166">29.540</text>
+<text x="24" y="196">queue · после</text><rect x="166" y="180" width="0.24" height="20" fill="#00806a"/><text x="178.24" y="196">0.018</text>
+<text x="24" y="258">report · до</text><rect x="166" y="242" width="418.00" height="20" fill="#485e86"/><text x="596.00" y="258">31.852</text>
+<text x="24" y="288">report · после</text><rect x="166" y="272" width="21.02" height="20" fill="#00806a"/><text x="199.02" y="288">1.602</text>
+</g></svg>

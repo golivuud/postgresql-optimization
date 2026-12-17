@@ -1,0 +1,4 @@
+case,before_ms,after_ms,before_buffers,after_buffers,index_bytes,rows
+history,25.727,0.015,7353,23,31563776,20
+queue,29.54,0.018,7353,40,245760,50
+report,31.852,1.602,7398,88,32260096,100

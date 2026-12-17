@@ -1,0 +1,20 @@
+name: Benchmark
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: docker compose up --build --exit-code-from benchmark
+      - run: docker compose cp benchmark:/app/results ./ci-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: query-plans
+          path: ci-results
+      - if: always()
+        run: docker compose down -v
